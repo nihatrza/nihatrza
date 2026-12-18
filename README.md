@@ -42,7 +42,7 @@ My journey started with data analytics, business intelligence, and SQL-based ana
 | NYC Ride-Hailing Records | **243.5M+** |
 | NYC 311 Service Requests | **45.9M+** |
 | NYC 311 Storage Reduction | **81.5%** |
-| Cloud Platforms | **AWS · GCP · OCI** |
+| Cloud Platforms | **AWS ·  OCI** |
 
 </div>
 

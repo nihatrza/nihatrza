@@ -25,7 +25,7 @@ My journey started with data analytics, business intelligence, and SQL-based ana
 - 📅 Expected graduation: July 2027
 - 📊 Academic average: 94/100
 - 🔧 Focused on Data Engineering and Analytics Engineering
-- ☁️ Hands-on project experience with AWS, Google Cloud, and Oracle Cloud
+- ☁️ Hands-on project experience with AWS and Oracle Cloud
 - 🌱 Currently expanding my knowledge of Lakehouse architectures and distributed data processing
 - 💼 Open to Data Engineering internships and junior-level opportunities
 

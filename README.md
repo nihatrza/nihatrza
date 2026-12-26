@@ -7,6 +7,7 @@
 
 Building scalable data pipelines, analytical data warehouses, and cloud-based data platforms.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-62E5F8?style=for-the-badge&logo=vercel&logoColor=black)](https://nihat-rzaguluzada-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihat-rzaguluzada/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nihatrza)
 ![Location](https://img.shields.io/badge/Baku-Azerbaijan-009688?style=for-the-badge)
